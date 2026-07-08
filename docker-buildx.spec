@@ -1,7 +1,7 @@
 Summary:	Docker CLI plugin for extended build capabilities
 Name:		docker-buildx
 Version:	0.35.0
-Release:	1
+Release:	2
 License:	Apache v2.0
 Group:		Applications/System
 Source0:	https://github.com/docker/buildx/archive/v%{version}/%{name}-%{version}.tar.gz
@@ -15,7 +15,7 @@ Requires:	docker-ce-cli
 ExclusiveArch:	%go_arches
 BuildRoot:	%{tmpdir}/%{name}-%{version}-root-%(id -u -n)
 
-%define		go_pkg	github.com/docker/build
+%define		go_pkg	github.com/docker/buildx
 %undefine	_debugsource_packages
 
 %description
@@ -40,7 +40,7 @@ CGO_ENABLED=0 \
 	-mod vendor \
 	-v \
 	-trimpath \
-	-ldflags "-X %{go_pkg}/version.Version=%{version} -X %{go_pkg}/version.Revision=%{release} -X %{go_pkg}/version.Package=github.com/docker/build" \
+	-ldflags "-X %{go_pkg}/version.Version=v%{version} -X %{go_pkg}/version.Revision=%{release} -X %{go_pkg}/version.Package=github.com/docker/buildx" \
 	-o ./bin/build/docker-buildx \
 	./cmd/buildx
 
