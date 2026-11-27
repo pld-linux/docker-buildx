@@ -1,13 +1,13 @@
 Summary:	Docker CLI plugin for extended build capabilities
 Name:		docker-buildx
-Version:	0.35.0
-Release:	2
+Version:	0.39.1
+Release:	1
 License:	Apache v2.0
 Group:		Applications/System
 Source0:	https://github.com/docker/buildx/archive/v%{version}/%{name}-%{version}.tar.gz
-# Source0-md5:	e46d1e899a5d1b562861731644c47ffd
+# Source0-md5:	ad03359ab02aae67c1842ae14edfdf6c
 URL:		https://github.com/docker/buildx
-BuildRequires:	golang >= 1.25.9
+BuildRequires:	golang >= 1.26.8
 BuildRequires:	rpmbuild(macros) >= 2.009
 BuildRequires:	tar >= 1:1.22
 BuildRequires:	xz
